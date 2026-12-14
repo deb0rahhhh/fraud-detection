@@ -1,0 +1,14 @@
+# Virtual environment (rebuild it with pip)
+.venv/
+
+# Dataset (too big for GitHub, which rejects files over 100 MB)
+data/
+
+# Jupyter auto-backups
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+
+# Secrets (API keys, passwords)
+.env
