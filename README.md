@@ -3,8 +3,8 @@
 A fun practice project for exploring financial transaction data and building a model to detect fraud.
 
 ## Data
-I got this from Kaggle specifically from Aryan Kumar _https://www.kaggle.com/aryan208_
-- **Download from:** _ https://www.kaggle.com/datasets/aryan208/financial-transactions-dataset-for-fraud-detection?googsrc=ai-uk&select=financial_fraud_detection_dataset.csv _
+I got this from Kaggle specifically from Aryan Kumar https://www.kaggle.com/aryan208
+- **Download from:** https://www.kaggle.com/datasets/aryan208/financial-transactions-dataset-for-fraud-detection?googsrc=ai-uk&select=financial_fraud_detection_dataset.csv
 - **Save it as:** `data/financial_fraud_detection_dataset.csv`
 - The data is not stored in this repo because the file is too large (~800 MB).
 
